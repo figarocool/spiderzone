@@ -1,0 +1,18 @@
+Source: SpiderZOne.exe
+File version: 1.0.0.0
+Transformation marks not found.
+Warning: Change of virtualization level possible only in registered version. Set to 20%
+Process import ...
+Compile EXECryptor API library 22122 bytes; 5689 instructions; 531 jcc.
+Local transform: 139 bytes; 18 instructions; 0 jcc.
+Global transform: 149 bytes; 22 instructions; 0 jcc.
+Total: 22271 bytes; 5711 instructions; 531 jcc.
+Mix code: 30661 bytes; 7386 instructions; 531 jcc.
+Create extra code section at 0x00022000
+Assemble
+Create TLS directory
+Extra code section size: 161844 --> 30760 bytes
+Flush relocation info.
+Create backup
+Save
+Done.

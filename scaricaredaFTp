@@ -1,0 +1,21 @@
+****************
+COME SCARICARE DA FTP IN ANONYMO
+Conessione usando
+USER Anonymous
+pass sberla@sberla.it
+PASV
+227 Entering Passive Mode (206,16,4,27,66,88)
+ 
+ TYPE L => XCHE SONO FILE BInary
+ 
+GET nomefile
+
+una volta inviato il comando get bisogna conettersi all'ip è
+alla porta comunicata tramite il comando PASV..
+
+i primi 4 sono la IP
+206.16.4.27 66*256+88
+						Tramite questo calcolo => x*256+y
+						
+						
+						

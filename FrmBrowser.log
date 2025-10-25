@@ -1,0 +1,19 @@
+Riga 31: la classe SHDocVwCtl.WebBrowser del controllo browser non era una classe di controllo caricata.
+Riga 37: il nome della proprietà ExtentX in browser non è valido.
+Riga 38: il nome della proprietà ExtentY in browser non è valido.
+Riga 39: il nome della proprietà ViewMode in browser non è valido.
+Riga 40: il nome della proprietà Offline in browser non è valido.
+Riga 41: il nome della proprietà Silent in browser non è valido.
+Riga 42: il nome della proprietà RegisterAsBrowser in browser non è valido.
+Riga 43: il nome della proprietà RegisterAsDropTarget in browser non è valido.
+Riga 44: il nome della proprietà AutoArrange in browser non è valido.
+Riga 45: il nome della proprietà NoClientEdge in browser non è valido.
+Riga 46: il nome della proprietà AlignLeft in browser non è valido.
+Riga 47: il nome della proprietà NoWebView in browser non è valido.
+Riga 48: il nome della proprietà HideFileNames in browser non è valido.
+Riga 49: il nome della proprietà SingleClick in browser non è valido.
+Riga 50: il nome della proprietà SingleSelection in browser non è valido.
+Riga 51: il nome della proprietà NoFolders in browser non è valido.
+Riga 52: il nome della proprietà Transparent in browser non è valido.
+Riga 53: il nome della proprietà ViewID in browser non è valido.
+Riga 54: il nome della proprietà Location in browser non è valido.

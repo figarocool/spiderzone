@@ -1,0 +1,14 @@
+Riga 23: la classe MSComctlLib.Toolbar del controllo tbToolBar non era una classe di controllo caricata.
+Riga 73: la classe MSWinsockLib.Winsock del controllo ObjsoftwarePediaID non era una classe di controllo caricata.
+Riga 81: la classe MSWinsockLib.Winsock del controllo ObjSoftPedia non era una classe di controllo caricata.
+Riga 146: la classe MSWinsockLib.Winsock del controllo ObjsoftwareID non era una classe di controllo caricata.
+Riga 155: la classe MSWinsockLib.Winsock del controllo ObjIlSoftware non era una classe di controllo caricata.
+Riga 163: la classe MSWinsockLib.Winsock del controllo OBjScaricametoFile non era una classe di controllo caricata.
+Riga 171: la classe MSComctlLib.ProgressBar del controllo FIndBar non era una classe di controllo caricata.
+Riga 186: la classe MSWinsockLib.Winsock del controllo ObjDownload non era una classe di controllo caricata.
+Riga 194: la classe MSComctlLib.ImageList del controllo ImageList1 non era una classe di controllo caricata.
+Riga 224: la classe MSComctlLib.ListView del controllo ListFile non era una classe di controllo caricata.
+Riga 317: la classe MSComctlLib.ListView del controllo ListDownload non era una classe di controllo caricata.
+Riga 352: la classe MSComctlLib.ListView del controllo LstServer non era una classe di controllo caricata.
+Riga 437: la classe MSComctlLib.ImageList del controllo libreriaFile non era una classe di controllo caricata.
+Riga 463: la classe MSComctlLib.ListView del controllo FileList non era una classe di controllo caricata.

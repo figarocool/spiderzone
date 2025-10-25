@@ -1,0 +1,12 @@
+FrmAbout = 0, 0, 0, 0, C, 22, 29, 1290, 711, C
+FrmBrowser = 0, 0, 0, 0, C, 44, 58, 1312, 740, C
+FrmDirectory = 0, 0, 0, 0, C, 66, 87, 1334, 769, C
+FrmPrincipale = 132, 174, 1400, 856, , 110, 145, 1378, 827, C
+scrIlSoftware = 156, 156, 1056, 678, Z
+FunzioniGlobali = 78, 78, 978, 600, 
+DownloadWebFile = 52, 52, 952, 574, 
+scrDownload = 130, 130, 1030, 652, 
+MotoreDiRicercaStinghe = 104, 104, 1004, 626, 
+FrmWizard = 0, 0, 0, 0, C, 260, 260, 1160, 782, C
+scrSoftPedia = 0, 0, 0, 0, C
+FrmLogo = 0, 0, 0, 0, C, 88, 116, 1356, 798, C

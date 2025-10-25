@@ -1,0 +1,136 @@
+
+<html>
+<head>
+<title>Coding Technologies | mp3PROzone || file not found</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<meta name="description" content="Fireworks Splice HTML">
+
+<script language="JavaScript">
+<!--
+
+	function chkForm()
+    {
+     
+     if(document.Formular.Mail.value == "")
+      {
+       alert("please enter your e-mail address");
+       document.Formular.Mail.focus();
+       return false;
+      }
+     
+     if(document.Formular.Mail.value.indexOf('@') == -1)
+      {
+       alert("no valid e-mail address");
+       document.Formular.Mail.focus();
+       return false;
+      }
+     
+    }
+    
+//-->
+</script>
+</head>
+<body bgcolor="#000000"  "link="#FF6600" vlink="#FF6600" alink="#CC3300" text="#000066">
+<font face="Georgia, Times New Roman, Times, serif" size="+1"><a name="top"></a></font> 
+<center>
+
+
+<!-- table 1 -->
+  <table border="0" cellpadding="0" cellspacing="0" width="740">
+    <tr> <!-- Shim row, height 1. --> 
+      <td><img src="../elements/headerelements/shim.gif" width="226" height="1" border="0"></td>
+      <td><img src="../elements/headerelements/shim.gif" width="514" height="1" border="0"></td>
+      <td><img src="../elements/headerelements/shim.gif" width="1" height="1" border="0"></td>
+    </tr>
+    <tr valign="top"><!-- row 1 --> 
+      <td><img name="home" src="../elements/headerelements/home.gif" width="226" height="105" border="0" usemap="#m_home" alt="home"></td>
+      <td bgcolor="#0099CC">&nbsp;</td>
+      <td><img src="../elements/headerelements/shim.gif" width="1" height="105" border="0"></td>
+    </tr>
+    <map name="m_home"><area shape="poly" coords="17,37,10,75,140,74,147,11,101,10,93,37,17,37" href="http://www.codingtechnologies.com" target="_blank"></map> 
+  </table>
+
+
+<!-- table 2 for content -->
+  <table border="0" cellpadding="0" cellspacing="0" width="740">
+    
+    <tr> <!-- Shim row, height 1. --> 
+      <td width="60"><img src="../elements/middleelements/shim_darkblue.gif" width="60" height="1" border="0"></td>
+      <td width="434"><img src="../elements/middleelements/shim_darkblue.gif" width="434" height="1" border="0"></td>
+      <td width="49"><img src="../elements/middleelements/shim_darkblue.gif" width="49" height="1" border="0"></td>
+      <td width="197"><img src="../elements/middleelements/shim_darkblue.gif" width="197" height="1" border="0"></td>
+      <td width="1"><img src="../elements/middleelements/shim.gif" width="1" height="1" border="0"></td>
+    </tr>
+    <tr><!-- row 1 --> 
+      <td bgcolor="#33CCFF" valign="top" height="48" width="60">&nbsp;</td>
+      <td bgcolor="#33CCFF" height="48" valign="bottom" width="434"> 
+        <p align="left">&nbsp;</p>
+      </td>
+      <td bgcolor="#33CCFF" background="../elements/middleelements/rundung_mp3PRO.gif" valign="top" height="48" width="49">&nbsp;</td>
+      <td bgcolor="#0099CC" valign="top" height="48" width="197">&nbsp;</td>
+      <td valign="top" width="1"><img src="../elements/middleelements/shim.gif" width="1" height="48" border="0"></td>
+    </tr>
+    <tr><!-- row 2 --> 
+      <td bgcolor="#33CCFF" valign="top" width="60">&nbsp;</td> 
+      <td bgcolor="#33CCFF" valign="top"> 
+        <p><font face="Verdana, Arial, Helvetica, sans-serif" size="2">We are 
+          sorry, the requested file was not found on this server. But maybe we 
+          can help you anyway:</font> </p>
+        <p><font face="Verdana, Arial, Helvetica, sans-serif" size="2"><b><font color="#FF6600" size="3"><a href="../download.htm">free 
+          Thomson mp3PRO Player/Encoder</a></font></b></font></p>
+        <p><font face="Verdana, Arial, Helvetica, sans-serif" size="3"><b><font color="#FF6600"><a href="../download_winamp.htm">free 
+          Winamp Plugin</a></font></b></font> </p>
+        <p><font face="Verdana, Arial, Helvetica, sans-serif" size="2"><br>
+          At <a href="../download.htm"><font color="#000066">http://www.mp3PROzone.com/download.htm</font></a> 
+          you will always find the latest version of the mp3PRO demo software 
+          as well as more information about mp3PRO.</font></p>
+        <p>&nbsp;</p>
+        <p><font face="Verdana, Arial, Helvetica, sans-serif" size="3"> </font></p>
+        <p align="center">&nbsp;</p>
+      </td>
+      <td bgcolor="#33CCFF" valign="top" width="49">&nbsp;</td>
+	  <td bgcolor="#0099cc" valign="top" width="197">&nbsp; </td>
+      <td valign="top" width="1"><img src="../elements/middleelements/shim.gif" width="1" height="1" border="0"></td>
+</table>
+  <!-- table 3 for disclaimer --> <!-- #BeginLibraryItem "/Library/disclaimer_mp3Prozone_plain.lbi" --><table border="0" cellpadding="0" cellspacing="0" width="740">
+    <!-- fwtable fwsrc="foot_2tab.png" fwbase="foottab.gif" --> 
+    <tr> <!-- Shim row, height 1. --> 
+      
+    <td><img src="../elements/footerelements/shim_lightblue.gif" width="510" height="1" border="0"></td>
+      
+    <td><img src="../elements/footerelements/shim_lightblue.gif" width="33" height="1" border="0"></td>
+      
+    <td><img src="../elements/footerelements/shim_darkblue.gif" width="131" height="1" border="0"></td>
+      
+    <td><img src="../elements/footerelements/shim_darkblue.gif" width="66" height="1" border="0"></td>
+      
+    <td><img src="../elements/footerelements/shim.gif" width="1" height="1" border="0"></td>
+    </tr>
+    <tr valign="top"><!-- row 1 --> 
+      
+    <td bgcolor="#33CCFF">&nbsp;</td>
+      
+    <td><img name="foottab_r1_c2" src="../elements/footerelements/foot_mp3PROzone_r1_c2.gif" width="33" height="31" border="0"></td>
+      
+    <td bgcolor="#0099CC" valign="bottom">&nbsp;</td>
+      
+    <td rowspan="2"><img src="../elements/footerelements/foot_mp3PRozone_plain.gif" width="66" height="68"></td>
+      
+    <td><img src="../elements/footerelements/shim.gif" width="1" height="31" border="0"></td>
+    </tr>
+    <tr valign="top"><!-- row 2 --> 
+      
+    <td colspan="2" bgcolor="#0099CC" valign="middle"> 
+      <div align="center"><font face="Verdana, Arial, Helvetica, sans-serif" size="1"><i>&copy; 
+        2002 Coding Technologies. All rights reserved.</i></font></div>
+      </td>
+      
+    <td bgcolor="#0099CC">&nbsp;</td>
+      
+    <td><img src="../elements/footerelements/shim.gif" width="1" height="37" border="0"></td>
+    </tr>
+   
+</table><!-- #EndLibraryItem --> 
+</center></body>
+</html>
+
